@@ -59,8 +59,6 @@ Six runs were tracked via MLflow, varying embedding dimension, learning rate, an
 
 **Best result: 85.7% test accuracy**, achieved with the smaller embedding dimension (32) rather than the larger one (64). This is a reasonable outcome given the dataset size — a larger embedding dimension has more parameters to fit with only ~28 training examples, increasing overfitting risk. The smaller embedding dimension generalized better to the held-out test set.
 
-Note also that repeated runs with identical hyperparameters (runs 4, 5, 6, and to a lesser extent 3) produced different accuracies — expected variance from random weight initialization on a very small dataset, not a sign of a bug.
-
 ![MLflow run comparison](mlflow_run_comparison.png)
 
 ## Honest Limitations
