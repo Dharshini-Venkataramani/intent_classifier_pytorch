@@ -74,7 +74,7 @@ Six runs were tracked via MLflow, varying embedding dimension, learning rate, an
 ```bash
 python -m venv venv
 source venv/bin/activate
-pip install torch mlflow scikit-learn pandas numpy fastapi uvicorn python-multipart
+pip install torch mlflow scikit-learn pandas numpy fastapi uvicorn python-multipart streamlit
 ```
 
 Train the model (runs multiple experiment configurations, logs to MLflow):
