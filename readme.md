@@ -102,6 +102,11 @@ docker build -t intent-classifier-api .
 docker run -p 8000:8000 intent-classifier-api
 ```
 
+Start the Frontend
+```bash
+streamlit run streamlit_app.py
+```
+
 ## Why I built this
 
 I wanted hands-on experience with the PyTorch + MLflow + deployment stack that a managed NLU platform had previously abstracted away from me in a production setting. Rebuilding the same category of problem — text-to-intent classification — from scratch, including the debugging process (version incompatibilities, model export issues, tracing errors), gave me a much clearer picture of what happens underneath production conversational AI systems.
